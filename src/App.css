@@ -4,7 +4,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(140deg, rgb(36, 36, 153));
+  background: linear-gradient(140deg, rgb(14, 14, 21));
 }
 .calculator{
   padding: 20px;
@@ -48,7 +48,7 @@
   flex: 1;
   font-size: 30px;
   padding: 5px 10px;
-  background-color: rgb(33, 30, 30);
+  background-color: rgb(65, 38, 38);
   border-radius: 10px;
   color: white;
 
